@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "operation": "BUY",
+        "name": "ETH",
+        "price": 1900.0,
+        "quantity": 0.15,
+        "time": "22-08-2026 15:37"
+    },
+    {
+        "id": 2,
+        "operation": "BUY",
+        "name": "BTC",
+        "price": 63000.0,
+        "quantity": 0.003,
+        "time": "22-08-2026 15:44"
+    },
+    {
+        "id": 3,
+        "operation": "BUY",
+        "name": "BTC",
+        "price": 67350.0,
+        "quantity": 0.001,
+        "time": "23-08-2026 12:23"
+    },
+    {
+        "id": 4,
+        "operation": "SELL",
+        "name": "BTC",
+        "price": 77600.0,
+        "quantity": 0.003,
+        "time": "23-08-2026 12:23"
+    },
+    {
+        "id": 5,
+        "operation": "SELL",
+        "name": "ETH",
+        "price": 2438.0,
+        "quantity": 0.15,
+        "time": "23-08-2026 12:26"
+    },
+    {
+        "id": 6,
+        "operation": "BUY",
+        "name": "SOL",
+        "price": 73.0,
+        "quantity": 4.0,
+        "time": "23-08-2026 12:27"
+    }
+]
